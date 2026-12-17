@@ -1,0 +1,16 @@
+.card {
+  max-width: 480px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background-color: darkblue;
+  color: #e5e7eb;
+}
+
+.author {
+  color: #aeb4c1;
+}
+
+.error {
+  color: #b91c1c;
+}

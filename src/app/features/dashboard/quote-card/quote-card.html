@@ -1,0 +1,10 @@
+<section class="card">
+  <h2>Quote of the day</h2>
+
+  @if (quote(); as q) {
+    <blockquote>"{{ q.quote }}"</blockquote>
+    <p class="author">{{ q.author }}</p>
+  } @else {
+    <p>Loading quote ...</p>
+  }
+</section>
