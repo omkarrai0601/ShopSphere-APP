@@ -9,5 +9,5 @@ import { Quote } from '../quotes.api';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class QuoteCard {
-  readonly quote = input<Quote | null>(null);
+  readonly quote = input<Quote | null | undefined>(null);
 }
