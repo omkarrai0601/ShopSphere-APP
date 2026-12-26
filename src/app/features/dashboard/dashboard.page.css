@@ -1,0 +1,13 @@
+.skeleton {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  max-width: 480px;
+  margin-top: 16px;
+}
+
+.skeleton-box {
+  height: 52px;
+  border-radius: 10px;
+  background: #e5e7eb;
+}

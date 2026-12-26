@@ -1,0 +1,21 @@
+<section class="card">
+  <h2>Shop by Category</h2>
+
+  @if (categories() === null) {
+    <p>Could not load Categories. Please try after some time</p>
+  } @else if (categories(); as list) {
+    <ul class="tiles">
+      @for (category of list; track category.slug) {
+        <li>
+          <a class="tile" routerLink="/products" [queryParams]="{ category: category.slug }">
+            {{ category.name }}
+          </a>
+        </li>
+      } @empty {
+        <li>No categories found</li>
+      }
+    </ul>
+  } @else {
+    <p>Loading categories...</p>
+  }
+</section>
