@@ -3,9 +3,10 @@ import { QuoteCard } from './quote-card/quote-card';
 import { QuotesAPI } from './quotes.api';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { catchError, of } from 'rxjs';
+import { Greeting } from './greeting/greeting';
 
 @Component({
-  imports: [QuoteCard],
+  imports: [QuoteCard, Greeting],
   selector: 'app-dashboard',
   styleUrl: './dashboard.page.css',
   templateUrl: './dashboard.page.html',

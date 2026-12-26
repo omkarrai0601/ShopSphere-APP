@@ -1,0 +1,15 @@
+h1 {
+  margin-bottom: 4px;
+  margin-left: 10px;
+}
+
+.day {
+  margin-top: 0;
+  color: #6b7280;
+  margin-left: 10px;
+
+  &:hover {
+    color: rgb(163, 116, 59);
+    cursor: pointer;
+  }
+}
