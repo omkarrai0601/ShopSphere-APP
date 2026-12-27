@@ -1,0 +1,12 @@
+<section class="not-found">
+  <p class="code">404</p>
+  <h1>Page not found</h1>
+  <p class="message">
+    The page <code> {{ path() }} </code> doesn't exist
+  </p>
+
+  <div class="actions">
+    <button type="button" class="btn btn-outline" (click)="goBack()">Go Back</button>
+    <a class="btn btn-primary" routerLink="/dashboard"> Go to dashboard</a>
+  </div>
+</section>
