@@ -1,0 +1,33 @@
+.card {
+  max-width: 480px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.tile {
+  display: block;
+  padding: 16px 8px;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.tile:hover,
+.tile:focus-visible {
+  background: #4338ca;
+}
+
+.error {
+  color: #b91c1c;
+}
