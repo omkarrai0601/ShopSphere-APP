@@ -1,1 +1,13 @@
+<app-greeting />
+
 <app-quote-card [quote]="quote()" />
+
+@defer (on viewport) {
+  <app-category-tiles />
+} @placeholder {
+  <div class="skeleton">
+    <div class="skeleton-box"></div>
+    <div class="skeleton-box"></div>
+    <div class="skeleton-box"></div>
+  </div>
+}
