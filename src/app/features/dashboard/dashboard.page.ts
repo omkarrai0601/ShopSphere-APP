@@ -5,9 +5,10 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { catchError, of } from 'rxjs';
 import { Greeting } from './greeting/greeting';
 import { CategoryTiles } from './category-tiles/category-tiles';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [QuoteCard, Greeting, CategoryTiles],
+  imports: [QuoteCard, Greeting, CategoryTiles, RouterLink],
   selector: 'app-dashboard',
   styleUrl: './dashboard.page.css',
   templateUrl: './dashboard.page.html',
